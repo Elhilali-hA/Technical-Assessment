@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('lesson-studio-theme')
+          var theme = saved === 'dark' || saved === 'light'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme = theme
+        } catch (_) {
+          document.documentElement.dataset.theme = 'light'
+          document.documentElement.style.colorScheme = 'light'
+        }
+      })()
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta name="description" content="A calm, focused space for your English lessons." />
+    <title>Boston English Center · English Reader</title>
+    <script type="module" crossorigin src="/assets/index-BKUArpBi.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-eY5NRiSH.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
