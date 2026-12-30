@@ -141,9 +141,7 @@ export const lesson: Lesson = {
       number: 5,
       layout: 'focus',
       title: 'New Vocabulary1:',
-      sections: [
-        { id: 'developer-note', heading: 'Developer note(the vocabulary must have audios and images)' },
-      ],
+      sections: [],
       vocabulary: [
         {
           word: 'undercooked',
